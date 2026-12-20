@@ -25,6 +25,8 @@ Google Maps credentials are configured at runtime and stored outside the reposit
 
 ## Generate a campaign mission
 
+The fresh larger Baltic campaign is **Operation Baltic Horizon - Opening Watch**, with 104 tracked assets (56 NATO / 48 Russian), 88 opening participants, 16 off-map reserves and dispersed starting positions. See the [briefing](docs/operation_baltic_horizon_briefing.md), [full order of battle](docs/baltic_horizon_orbat.md) and [CSV tracker](campaign/baltic_horizon_orbat.csv). Run `npm run generate:baltic-horizon` to regenerate its opening mission.
+
 The Baltic geography, database catalog and technical fixture are documented in [docs/baltic_operational_area.md](docs/baltic_operational_area.md). Run `npm run generate:baltic-setup` to regenerate its fixture.
 
 The first fictional Baltic combat mission, **Operation Baltic Shield - First Contact**, fields 20 NATO and 16 Russian units across air, maritime and shore-defense roles. See [the briefing and ORBAT](docs/operation_baltic_shield_briefing.md). Run `npm run generate:baltic-shield` to regenerate the mission.

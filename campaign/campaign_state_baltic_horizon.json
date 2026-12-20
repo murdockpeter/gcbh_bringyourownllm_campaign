@@ -1,0 +1,3122 @@
+{
+  "campaign_id": "baltic_horizon",
+  "campaign_name": "Baltic Horizon - Reinforced Baltic Campaign",
+  "version": 1,
+  "current_time_local": "2026-06-15T07:30:00+03:00",
+  "turn": 1,
+  "notes": [
+    "Fresh independent fictional campaign; no Baltic Shield or Hormuz losses carried forward.",
+    "104 individually identified assets; 88 opening participants and 16 off-map reserves.",
+    "Ground nodes represent game elements, not complete real batteries or regiments.",
+    "Reserve release times are earliest planning eligibility, not automatic arrivals."
+  ],
+  "sides": {
+    "blue": {
+      "theater_logistics": {
+        "fuel_points": 1500,
+        "ordnance_points": 1500,
+        "repair_capacity_points": 120
+      },
+      "units": [
+        {
+          "unit_name": "NATO Air Defense Frigate 1",
+          "platform_class": "Sachsen FFGHM",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 18,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "58.050000 N, 19.900000 E; Escort Group 1",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "N-001",
+          "domain": "ship",
+          "formation": "Escort Group 1",
+          "campaign_role": "NATO Air Defense Frigate",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "NATO ASW Frigate 1",
+          "platform_class": "Brandenburg FFGHM",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 18,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "58.200000 N, 20.200000 E; Escort Group 1",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "N-002",
+          "domain": "ship",
+          "formation": "Escort Group 1",
+          "campaign_role": "NATO ASW Frigate",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "NATO Sustainment 1",
+          "platform_class": "Henry J Kaiser",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 18,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "57.900000 N, 20.200000 E; Escort Group 1",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "N-003",
+          "domain": "ship",
+          "formation": "Escort Group 1",
+          "campaign_role": "Baltic Sustainment 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "NATO Air Defense Frigate 2",
+          "platform_class": "Sachsen FFGHM",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 18,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "58.700000 N, 20.700000 E; Escort Group 2",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "N-004",
+          "domain": "ship",
+          "formation": "Escort Group 2",
+          "campaign_role": "NATO Air Defense Frigate",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "NATO ASW Frigate 2",
+          "platform_class": "Brandenburg FFGHM",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 18,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "58.850000 N, 21.000000 E; Escort Group 2",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "N-005",
+          "domain": "ship",
+          "formation": "Escort Group 2",
+          "campaign_role": "NATO ASW Frigate",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "NATO Sustainment 2",
+          "platform_class": "Henry J Kaiser",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 18,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "58.550000 N, 21.000000 E; Escort Group 2",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "N-006",
+          "domain": "ship",
+          "formation": "Escort Group 2",
+          "campaign_role": "Baltic Sustainment 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Amari Air Base",
+          "platform_class": "Airbase",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 0,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "59.260000 N, 24.210000 E; Forward Aviation",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "N-007",
+          "domain": "ground",
+          "formation": "Forward Aviation",
+          "campaign_role": "Amari Air Base",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Lielvarde Air Base",
+          "platform_class": "Airbase",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 0,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "56.780000 N, 24.850000 E; Forward Aviation",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "N-008",
+          "domain": "ground",
+          "formation": "Forward Aviation",
+          "campaign_role": "Lielvarde Air Base",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Estonia SAM Detachment 1",
+          "platform_class": "MIM-104 Patriot PAC-2",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 0,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "59.220000 N, 24.300000 E; Estonia Defense Sector",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "N-009",
+          "domain": "ground",
+          "formation": "Estonia Defense Sector",
+          "campaign_role": "Estonia SAM Detachment",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Estonia Radar Post 1",
+          "platform_class": "Generic Radar Post 170",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 0,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "59.180000 N, 24.250000 E; Estonia Defense Sector",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "N-010",
+          "domain": "ground",
+          "formation": "Estonia Defense Sector",
+          "campaign_role": "Estonia Radar Post",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Estonia SAM Detachment 2",
+          "platform_class": "MIM-104 Patriot PAC-2",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 0,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "59.080000 N, 24.500000 E; Estonia Defense Sector",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "N-011",
+          "domain": "ground",
+          "formation": "Estonia Defense Sector",
+          "campaign_role": "Estonia SAM Detachment",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Estonia Radar Post 2",
+          "platform_class": "Generic Radar Post 170",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 0,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "59.030000 N, 24.150000 E; Estonia Defense Sector",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "N-012",
+          "domain": "ground",
+          "formation": "Estonia Defense Sector",
+          "campaign_role": "Estonia Radar Post",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Latvia SAM Detachment 1",
+          "platform_class": "MIM-104 Patriot PAC-3",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 0,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "56.850000 N, 25.050000 E; Latvia Defense Sector",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "N-013",
+          "domain": "ground",
+          "formation": "Latvia Defense Sector",
+          "campaign_role": "Latvia SAM Detachment",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Latvia Radar Post 1",
+          "platform_class": "Generic Mobile Radar Post 170",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 0,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "56.900000 N, 24.800000 E; Latvia Defense Sector",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "N-014",
+          "domain": "ground",
+          "formation": "Latvia Defense Sector",
+          "campaign_role": "Latvia Radar Post",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Latvia SAM Detachment 2",
+          "platform_class": "MIM-104 Patriot PAC-3",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 0,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "56.900000 N, 25.200000 E; Latvia Defense Sector",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "N-015",
+          "domain": "ground",
+          "formation": "Latvia Defense Sector",
+          "campaign_role": "Latvia SAM Detachment",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Latvia Radar Post 2",
+          "platform_class": "Generic Mobile Radar Post 170",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 0,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "57.100000 N, 25.000000 E; Latvia Defense Sector",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "N-016",
+          "domain": "ground",
+          "formation": "Latvia Defense Sector",
+          "campaign_role": "Latvia Radar Post",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP 01",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "57.800000 N, 20.800000 E; Maritime Fighter Wing",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-017",
+          "domain": "air",
+          "formation": "Maritime Fighter Wing",
+          "campaign_role": "Viper CAP 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP 02",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "57.800000 N, 21.050000 E; Maritime Fighter Wing",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-018",
+          "domain": "air",
+          "formation": "Maritime Fighter Wing",
+          "campaign_role": "Viper CAP 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP 03",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "57.800000 N, 21.300000 E; Maritime Fighter Wing",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-019",
+          "domain": "air",
+          "formation": "Maritime Fighter Wing",
+          "campaign_role": "Viper CAP 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP 04",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "57.800000 N, 21.550000 E; Maritime Fighter Wing",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-020",
+          "domain": "air",
+          "formation": "Maritime Fighter Wing",
+          "campaign_role": "Viper CAP 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP 05",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "57.800000 N, 21.800000 E; Maritime Fighter Wing",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-021",
+          "domain": "air",
+          "formation": "Maritime Fighter Wing",
+          "campaign_role": "Viper CAP 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP 06",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "57.930000 N, 20.800000 E; Maritime Fighter Wing",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-022",
+          "domain": "air",
+          "formation": "Maritime Fighter Wing",
+          "campaign_role": "Viper CAP 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP 07",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "57.930000 N, 21.050000 E; Maritime Fighter Wing",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-023",
+          "domain": "air",
+          "formation": "Maritime Fighter Wing",
+          "campaign_role": "Viper CAP 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP 08",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "57.930000 N, 21.300000 E; Maritime Fighter Wing",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-024",
+          "domain": "air",
+          "formation": "Maritime Fighter Wing",
+          "campaign_role": "Viper CAP 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP 09",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "57.930000 N, 21.550000 E; Maritime Fighter Wing",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-025",
+          "domain": "air",
+          "formation": "Maritime Fighter Wing",
+          "campaign_role": "Viper CAP 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP 10",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "57.930000 N, 21.800000 E; Maritime Fighter Wing",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-026",
+          "domain": "air",
+          "formation": "Maritime Fighter Wing",
+          "campaign_role": "Viper CAP 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP 11",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "58.700000 N, 24.000000 E; Northern Fighter Wing",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-027",
+          "domain": "air",
+          "formation": "Northern Fighter Wing",
+          "campaign_role": "Viper CAP 3",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP 12",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "58.700000 N, 24.250000 E; Northern Fighter Wing",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-028",
+          "domain": "air",
+          "formation": "Northern Fighter Wing",
+          "campaign_role": "Viper CAP 3",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP 13",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "58.700000 N, 24.500000 E; Northern Fighter Wing",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-029",
+          "domain": "air",
+          "formation": "Northern Fighter Wing",
+          "campaign_role": "Viper CAP 3",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP 14",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "58.700000 N, 24.750000 E; Northern Fighter Wing",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-030",
+          "domain": "air",
+          "formation": "Northern Fighter Wing",
+          "campaign_role": "Viper CAP 3",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP 15",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "58.700000 N, 25.000000 E; Northern Fighter Wing",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-031",
+          "domain": "air",
+          "formation": "Northern Fighter Wing",
+          "campaign_role": "Viper CAP 3",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP 16",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "58.830000 N, 24.000000 E; Northern Fighter Wing",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-032",
+          "domain": "air",
+          "formation": "Northern Fighter Wing",
+          "campaign_role": "Viper CAP 3",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP 17",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "58.830000 N, 24.250000 E; Northern Fighter Wing",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-033",
+          "domain": "air",
+          "formation": "Northern Fighter Wing",
+          "campaign_role": "Viper CAP 3",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP 18",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "58.830000 N, 24.500000 E; Northern Fighter Wing",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-034",
+          "domain": "air",
+          "formation": "Northern Fighter Wing",
+          "campaign_role": "Viper CAP 3",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP 19",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "58.830000 N, 24.750000 E; Northern Fighter Wing",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-035",
+          "domain": "air",
+          "formation": "Northern Fighter Wing",
+          "campaign_role": "Viper CAP 3",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP 20",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "58.830000 N, 25.000000 E; Northern Fighter Wing",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-036",
+          "domain": "air",
+          "formation": "Northern Fighter Wing",
+          "campaign_role": "Viper CAP 3",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Raven SEAD Strike 1",
+          "platform_class": "Tornado ECR (Germany)",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "57.300000 N, 24.200000 E; Tactical Strike Detachment",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-037",
+          "domain": "air",
+          "formation": "Tactical Strike Detachment",
+          "campaign_role": "Raven SEAD Strike 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Raven SEAD Strike 2",
+          "platform_class": "Tornado ECR (Germany)",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "57.300000 N, 24.450000 E; Tactical Strike Detachment",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-038",
+          "domain": "air",
+          "formation": "Tactical Strike Detachment",
+          "campaign_role": "Raven SEAD Strike 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Raven SEAD Strike 3",
+          "platform_class": "Tornado ECR (Germany)",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "57.300000 N, 24.700000 E; Tactical Strike Detachment",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-039",
+          "domain": "air",
+          "formation": "Tactical Strike Detachment",
+          "campaign_role": "Raven SEAD Strike 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Raven SEAD Strike 4",
+          "platform_class": "Tornado ECR (Germany)",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "57.300000 N, 24.950000 E; Tactical Strike Detachment",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-040",
+          "domain": "air",
+          "formation": "Tactical Strike Detachment",
+          "campaign_role": "Raven SEAD Strike 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Falcon Precision Strike 1",
+          "platform_class": "F-16C/D Block 50",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "57.800000 N, 24.400000 E; Tactical Strike Detachment",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-041",
+          "domain": "air",
+          "formation": "Tactical Strike Detachment",
+          "campaign_role": "Falcon Precision Strike 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Falcon Precision Strike 2",
+          "platform_class": "F-16C/D Block 50",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "57.800000 N, 24.650000 E; Tactical Strike Detachment",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-042",
+          "domain": "air",
+          "formation": "Tactical Strike Detachment",
+          "campaign_role": "Falcon Precision Strike 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Falcon Precision Strike 3",
+          "platform_class": "F-16C/D Block 50",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "57.800000 N, 24.900000 E; Tactical Strike Detachment",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-043",
+          "domain": "air",
+          "formation": "Tactical Strike Detachment",
+          "campaign_role": "Falcon Precision Strike 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Falcon Precision Strike 4",
+          "platform_class": "F-16C/D Block 50",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "57.800000 N, 25.150000 E; Tactical Strike Detachment",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-044",
+          "domain": "air",
+          "formation": "Tactical Strike Detachment",
+          "campaign_role": "Falcon Precision Strike 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Seeker MPA 1",
+          "platform_class": "P-8 MPA",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "58.100000 N, 22.200000 E; Maritime Surveillance",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-045",
+          "domain": "air",
+          "formation": "Maritime Surveillance",
+          "campaign_role": "Seeker MPA",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Seeker MPA 2",
+          "platform_class": "P-8 MPA",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "58.100000 N, 22.450000 E; Maritime Surveillance",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-046",
+          "domain": "air",
+          "formation": "Maritime Surveillance",
+          "campaign_role": "Seeker MPA",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Magic AEW",
+          "platform_class": "E-3C",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "58.100000 N, 22.700000 E; Air Support",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-047",
+          "domain": "air",
+          "formation": "Air Support",
+          "campaign_role": "Magic AEW",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Shell Tanker",
+          "platform_class": "KC-135R",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "58.100000 N, 22.950000 E; Air Support",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-048",
+          "domain": "air",
+          "formation": "Air Support",
+          "campaign_role": "Shell Tanker",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP Reserve 1",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 85,
+          "crew_fatigue_pct": 5,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "Off-map national staging; transfer and recovery acceptance required",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-049",
+          "domain": "air",
+          "formation": "Campaign Reserve",
+          "campaign_role": "Viper CAP 1",
+          "participation": "off_map_reserve",
+          "earliest_release_local": "2026-06-15T13:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP Reserve 2",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 85,
+          "crew_fatigue_pct": 5,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "Off-map national staging; transfer and recovery acceptance required",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-050",
+          "domain": "air",
+          "formation": "Campaign Reserve",
+          "campaign_role": "Viper CAP 1",
+          "participation": "off_map_reserve",
+          "earliest_release_local": "2026-06-15T13:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP Reserve 3",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 85,
+          "crew_fatigue_pct": 5,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "Off-map national staging; transfer and recovery acceptance required",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-051",
+          "domain": "air",
+          "formation": "Campaign Reserve",
+          "campaign_role": "Viper CAP 1",
+          "participation": "off_map_reserve",
+          "earliest_release_local": "2026-06-15T13:30:00+03:00"
+        },
+        {
+          "unit_name": "Viper CAP Reserve 4",
+          "platform_class": "Typhoon",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 85,
+          "crew_fatigue_pct": 5,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "Off-map national staging; transfer and recovery acceptance required",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-052",
+          "domain": "air",
+          "formation": "Campaign Reserve",
+          "campaign_role": "Viper CAP 1",
+          "participation": "off_map_reserve",
+          "earliest_release_local": "2026-06-15T13:30:00+03:00"
+        },
+        {
+          "unit_name": "Raven SEAD Strike Reserve 1",
+          "platform_class": "Tornado ECR (Germany)",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 85,
+          "crew_fatigue_pct": 5,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "Off-map national staging; transfer and recovery acceptance required",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-053",
+          "domain": "air",
+          "formation": "Campaign Reserve",
+          "campaign_role": "Raven SEAD Strike 1",
+          "participation": "off_map_reserve",
+          "earliest_release_local": "2026-06-15T13:30:00+03:00"
+        },
+        {
+          "unit_name": "Raven SEAD Strike Reserve 2",
+          "platform_class": "Tornado ECR (Germany)",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 85,
+          "crew_fatigue_pct": 5,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "Off-map national staging; transfer and recovery acceptance required",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-054",
+          "domain": "air",
+          "formation": "Campaign Reserve",
+          "campaign_role": "Raven SEAD Strike 1",
+          "participation": "off_map_reserve",
+          "earliest_release_local": "2026-06-15T13:30:00+03:00"
+        },
+        {
+          "unit_name": "Falcon Precision Strike Reserve 1",
+          "platform_class": "F-16C/D Block 50",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 85,
+          "crew_fatigue_pct": 5,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "Off-map national staging; transfer and recovery acceptance required",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-055",
+          "domain": "air",
+          "formation": "Campaign Reserve",
+          "campaign_role": "Falcon Precision Strike 1",
+          "participation": "off_map_reserve",
+          "earliest_release_local": "2026-06-15T13:30:00+03:00"
+        },
+        {
+          "unit_name": "Falcon Precision Strike Reserve 2",
+          "platform_class": "F-16C/D Block 50",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 85,
+          "crew_fatigue_pct": 5,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "Off-map national staging; transfer and recovery acceptance required",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "N-056",
+          "domain": "air",
+          "formation": "Campaign Reserve",
+          "campaign_role": "Falcon Precision Strike 1",
+          "participation": "off_map_reserve",
+          "earliest_release_local": "2026-06-15T13:30:00+03:00"
+        }
+      ]
+    },
+    "red": {
+      "theater_logistics": {
+        "fuel_points": 1500,
+        "ordnance_points": 1500,
+        "repair_capacity_points": 120
+      },
+      "units": [
+        {
+          "unit_name": "Russian Corvette 1",
+          "platform_class": "Pr 20380 Steregushchiy",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 18,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "55.430000 N, 19.900000 E; Forward Surface Group",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "R-001",
+          "domain": "ship",
+          "formation": "Forward Surface Group",
+          "campaign_role": "Russian Corvette 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Russian Corvette 2",
+          "platform_class": "Pr 20380 Steregushchiy",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 18,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "55.500000 N, 20.200000 E; Forward Surface Group",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "R-002",
+          "domain": "ship",
+          "formation": "Forward Surface Group",
+          "campaign_role": "Russian Corvette 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Russian Corvette 3",
+          "platform_class": "Pr 20380 Steregushchiy",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 18,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "55.650000 N, 19.900000 E; Forward Surface Group",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "R-003",
+          "domain": "ship",
+          "formation": "Forward Surface Group",
+          "campaign_role": "Russian Corvette 2",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Russian Corvette 4",
+          "platform_class": "Pr 20380 Steregushchiy",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 18,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "55.800000 N, 20.200000 E; Forward Surface Group",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "R-004",
+          "domain": "ship",
+          "formation": "Forward Surface Group",
+          "campaign_role": "Russian Corvette 2",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Russian Support Frigate 1",
+          "platform_class": "Pr 11540 Yastreb",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 18,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "55.950000 N, 19.900000 E; Southern Surface Group",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "R-005",
+          "domain": "ship",
+          "formation": "Southern Surface Group",
+          "campaign_role": "Russian Support Frigate",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Russian Support Frigate 2",
+          "platform_class": "Pr 11540 Yastreb",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 18,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "56.100000 N, 20.200000 E; Southern Surface Group",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "R-006",
+          "domain": "ship",
+          "formation": "Southern Surface Group",
+          "campaign_role": "Russian Support Frigate",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Russian Air Base 1",
+          "platform_class": "Airstrip (Russia)",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 0,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "54.770000 N, 20.400000 E; Southern Defense Sector",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "R-007",
+          "domain": "ground",
+          "formation": "Southern Defense Sector",
+          "campaign_role": "Russian Air Base",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Russian Air Base 2",
+          "platform_class": "Airstrip (Russia)",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 0,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "54.650000 N, 20.850000 E; Southern Defense Sector",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "R-008",
+          "domain": "ground",
+          "formation": "Southern Defense Sector",
+          "campaign_role": "Russian Air Base",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Russian SAM Sector 1",
+          "platform_class": "S-300PMU-2",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 0,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "54.850000 N, 20.800000 E; Southern Defense Sector",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "R-009",
+          "domain": "ground",
+          "formation": "Southern Defense Sector",
+          "campaign_role": "Russian SAM Sector",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Russian SAM Sector 2",
+          "platform_class": "S-300PMU-2",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 0,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "54.650000 N, 20.600000 E; Southern Defense Sector",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "R-010",
+          "domain": "ground",
+          "formation": "Southern Defense Sector",
+          "campaign_role": "Russian SAM Sector",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Russian Point Defense 1",
+          "platform_class": "Pantsir-S1",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 0,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "54.900000 N, 20.700000 E; Southern Defense Sector",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "R-011",
+          "domain": "ground",
+          "formation": "Southern Defense Sector",
+          "campaign_role": "Russian Point Defense",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Russian Point Defense 2",
+          "platform_class": "Pantsir-S1",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 0,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "54.700000 N, 20.700000 E; Southern Defense Sector",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "R-012",
+          "domain": "ground",
+          "formation": "Southern Defense Sector",
+          "campaign_role": "Russian Point Defense",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Russian Coastal Radar 1",
+          "platform_class": "Generic Radar Post 170",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 0,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "54.900000 N, 20.200000 E; Southern Defense Sector",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "R-013",
+          "domain": "ground",
+          "formation": "Southern Defense Sector",
+          "campaign_role": "Russian Coastal Radar",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Russian Coastal Radar 2",
+          "platform_class": "Generic Radar Post 170",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 0,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "54.780000 N, 20.600000 E; Southern Defense Sector",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "R-014",
+          "domain": "ground",
+          "formation": "Southern Defense Sector",
+          "campaign_role": "Russian Coastal Radar",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Russian Coastal Battery 1",
+          "platform_class": "K-300P Bastion-P",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 0,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "54.900000 N, 20.350000 E; Southern Defense Sector",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "R-015",
+          "domain": "ground",
+          "formation": "Southern Defense Sector",
+          "campaign_role": "Russian Coastal Battery",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Russian Coastal Battery 2",
+          "platform_class": "K-300P Bastion-P",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 0,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 95,
+          "ammo_pct": 100,
+          "current_location": "54.650000 N, 20.350000 E; Southern Defense Sector",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 3
+          },
+          "unit_id": "R-016",
+          "domain": "ground",
+          "formation": "Southern Defense Sector",
+          "campaign_role": "Russian Coastal Battery",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Flanker CAP 01",
+          "platform_class": "Su-27",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "55.250000 N, 21.400000 E; Fighter Detachment",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-017",
+          "domain": "air",
+          "formation": "Fighter Detachment",
+          "campaign_role": "Flanker CAP 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Flanker CAP 02",
+          "platform_class": "Su-27",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "55.250000 N, 21.650000 E; Fighter Detachment",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-018",
+          "domain": "air",
+          "formation": "Fighter Detachment",
+          "campaign_role": "Flanker CAP 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Flanker CAP 03",
+          "platform_class": "Su-27",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "55.250000 N, 21.900000 E; Fighter Detachment",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-019",
+          "domain": "air",
+          "formation": "Fighter Detachment",
+          "campaign_role": "Flanker CAP 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Flanker CAP 04",
+          "platform_class": "Su-27",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "55.250000 N, 22.150000 E; Fighter Detachment",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-020",
+          "domain": "air",
+          "formation": "Fighter Detachment",
+          "campaign_role": "Flanker CAP 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Flanker CAP 05",
+          "platform_class": "Su-27",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "55.380000 N, 21.400000 E; Fighter Detachment",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-021",
+          "domain": "air",
+          "formation": "Fighter Detachment",
+          "campaign_role": "Flanker CAP 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Flanker CAP 06",
+          "platform_class": "Su-27",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "55.380000 N, 21.650000 E; Fighter Detachment",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-022",
+          "domain": "air",
+          "formation": "Fighter Detachment",
+          "campaign_role": "Flanker CAP 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Flanker CAP 07",
+          "platform_class": "Su-27",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "55.380000 N, 21.900000 E; Fighter Detachment",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-023",
+          "domain": "air",
+          "formation": "Fighter Detachment",
+          "campaign_role": "Flanker CAP 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Flanker CAP 08",
+          "platform_class": "Su-27",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "55.380000 N, 22.150000 E; Fighter Detachment",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-024",
+          "domain": "air",
+          "formation": "Fighter Detachment",
+          "campaign_role": "Flanker CAP 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Flanker CAP 09",
+          "platform_class": "Su-27",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "55.510000 N, 21.400000 E; Fighter Detachment",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-025",
+          "domain": "air",
+          "formation": "Fighter Detachment",
+          "campaign_role": "Flanker CAP 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Flanker CAP 10",
+          "platform_class": "Su-27",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "55.510000 N, 21.650000 E; Fighter Detachment",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-026",
+          "domain": "air",
+          "formation": "Fighter Detachment",
+          "campaign_role": "Flanker CAP 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Flanker CAP 11",
+          "platform_class": "Su-27",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "55.510000 N, 21.900000 E; Fighter Detachment",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-027",
+          "domain": "air",
+          "formation": "Fighter Detachment",
+          "campaign_role": "Flanker CAP 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Flanker CAP 12",
+          "platform_class": "Su-27",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "55.510000 N, 22.150000 E; Fighter Detachment",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-028",
+          "domain": "air",
+          "formation": "Fighter Detachment",
+          "campaign_role": "Flanker CAP 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Fencer Maritime 1",
+          "platform_class": "Su-24M",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "55.900000 N, 20.800000 E; Maritime Raid",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-029",
+          "domain": "air",
+          "formation": "Maritime Raid",
+          "campaign_role": "Fencer Maritime 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Fencer Maritime 2",
+          "platform_class": "Su-24M",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "55.900000 N, 21.050000 E; Maritime Raid",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-030",
+          "domain": "air",
+          "formation": "Maritime Raid",
+          "campaign_role": "Fencer Maritime 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Fencer Maritime 3",
+          "platform_class": "Su-24M",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "55.900000 N, 21.300000 E; Maritime Raid",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-031",
+          "domain": "air",
+          "formation": "Maritime Raid",
+          "campaign_role": "Fencer Maritime 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Fencer Maritime 4",
+          "platform_class": "Su-24M",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "56.030000 N, 20.800000 E; Maritime Raid",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-032",
+          "domain": "air",
+          "formation": "Maritime Raid",
+          "campaign_role": "Fencer Maritime 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Fencer Maritime 5",
+          "platform_class": "Su-24M",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "56.030000 N, 21.050000 E; Maritime Raid",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-033",
+          "domain": "air",
+          "formation": "Maritime Raid",
+          "campaign_role": "Fencer Maritime 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Fencer Maritime 6",
+          "platform_class": "Su-24M",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "56.030000 N, 21.300000 E; Maritime Raid",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-034",
+          "domain": "air",
+          "formation": "Maritime Raid",
+          "campaign_role": "Fencer Maritime 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Fencer Strike 1",
+          "platform_class": "Su-24M",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "55.900000 N, 23.000000 E; Airfield Raid",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-035",
+          "domain": "air",
+          "formation": "Airfield Raid",
+          "campaign_role": "Fencer Strike 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Fencer Strike 2",
+          "platform_class": "Su-24M",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "55.900000 N, 23.250000 E; Airfield Raid",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-036",
+          "domain": "air",
+          "formation": "Airfield Raid",
+          "campaign_role": "Fencer Strike 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Fencer Strike 3",
+          "platform_class": "Su-24M",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "55.900000 N, 23.500000 E; Airfield Raid",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-037",
+          "domain": "air",
+          "formation": "Airfield Raid",
+          "campaign_role": "Fencer Strike 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Fencer Strike 4",
+          "platform_class": "Su-24M",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "56.030000 N, 23.000000 E; Airfield Raid",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-038",
+          "domain": "air",
+          "formation": "Airfield Raid",
+          "campaign_role": "Fencer Strike 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Fencer Strike 5",
+          "platform_class": "Su-24M",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "56.030000 N, 23.250000 E; Airfield Raid",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-039",
+          "domain": "air",
+          "formation": "Airfield Raid",
+          "campaign_role": "Fencer Strike 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Fencer Strike 6",
+          "platform_class": "Su-24M",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 90,
+          "crew_fatigue_pct": 10,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "56.030000 N, 23.500000 E; Airfield Raid",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-040",
+          "domain": "air",
+          "formation": "Airfield Raid",
+          "campaign_role": "Fencer Strike 1",
+          "participation": "opening_mission",
+          "earliest_release_local": "2026-06-15T07:30:00+03:00"
+        },
+        {
+          "unit_name": "Flanker CAP Reserve 1",
+          "platform_class": "Su-27",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 85,
+          "crew_fatigue_pct": 5,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "Off-map national staging; transfer and recovery acceptance required",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-041",
+          "domain": "air",
+          "formation": "Campaign Reserve",
+          "campaign_role": "Flanker CAP 1",
+          "participation": "off_map_reserve",
+          "earliest_release_local": "2026-06-15T13:30:00+03:00"
+        },
+        {
+          "unit_name": "Flanker CAP Reserve 2",
+          "platform_class": "Su-27",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 85,
+          "crew_fatigue_pct": 5,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "Off-map national staging; transfer and recovery acceptance required",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-042",
+          "domain": "air",
+          "formation": "Campaign Reserve",
+          "campaign_role": "Flanker CAP 1",
+          "participation": "off_map_reserve",
+          "earliest_release_local": "2026-06-15T13:30:00+03:00"
+        },
+        {
+          "unit_name": "Flanker CAP Reserve 3",
+          "platform_class": "Su-27",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 85,
+          "crew_fatigue_pct": 5,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "Off-map national staging; transfer and recovery acceptance required",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-043",
+          "domain": "air",
+          "formation": "Campaign Reserve",
+          "campaign_role": "Flanker CAP 1",
+          "participation": "off_map_reserve",
+          "earliest_release_local": "2026-06-15T13:30:00+03:00"
+        },
+        {
+          "unit_name": "Flanker CAP Reserve 4",
+          "platform_class": "Su-27",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 85,
+          "crew_fatigue_pct": 5,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "Off-map national staging; transfer and recovery acceptance required",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-044",
+          "domain": "air",
+          "formation": "Campaign Reserve",
+          "campaign_role": "Flanker CAP 1",
+          "participation": "off_map_reserve",
+          "earliest_release_local": "2026-06-15T13:30:00+03:00"
+        },
+        {
+          "unit_name": "Fencer Maritime Reserve 1",
+          "platform_class": "Su-24M",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 85,
+          "crew_fatigue_pct": 5,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "Off-map national staging; transfer and recovery acceptance required",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-045",
+          "domain": "air",
+          "formation": "Campaign Reserve",
+          "campaign_role": "Fencer Maritime 1",
+          "participation": "off_map_reserve",
+          "earliest_release_local": "2026-06-15T13:30:00+03:00"
+        },
+        {
+          "unit_name": "Fencer Maritime Reserve 2",
+          "platform_class": "Su-24M",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 85,
+          "crew_fatigue_pct": 5,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "Off-map national staging; transfer and recovery acceptance required",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-046",
+          "domain": "air",
+          "formation": "Campaign Reserve",
+          "campaign_role": "Fencer Maritime 1",
+          "participation": "off_map_reserve",
+          "earliest_release_local": "2026-06-15T13:30:00+03:00"
+        },
+        {
+          "unit_name": "Fencer Strike Reserve 1",
+          "platform_class": "Su-24M",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 85,
+          "crew_fatigue_pct": 5,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "Off-map national staging; transfer and recovery acceptance required",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-047",
+          "domain": "air",
+          "formation": "Campaign Reserve",
+          "campaign_role": "Fencer Strike 1",
+          "participation": "off_map_reserve",
+          "earliest_release_local": "2026-06-15T13:30:00+03:00"
+        },
+        {
+          "unit_name": "Fencer Strike Reserve 2",
+          "platform_class": "Su-24M",
+          "status": "operational",
+          "mission_capable": true,
+          "structural_integrity_pct": 100,
+          "speed_limit_kts": 420,
+          "readiness_pct": 85,
+          "crew_fatigue_pct": 5,
+          "fuel_pct": 85,
+          "ammo_pct": 100,
+          "current_location": "Off-map national staging; transfer and recovery acceptance required",
+          "damage": [],
+          "repair": {
+            "emergency_hours_remaining": 0,
+            "pier_side_hours_required": 0,
+            "full_reconstitution_days": 0,
+            "port_required": false
+          },
+          "logistics": {
+            "daily_upkeep_points": 2,
+            "sorties_available_next_12h": 1
+          },
+          "unit_id": "R-048",
+          "domain": "air",
+          "formation": "Campaign Reserve",
+          "campaign_role": "Fencer Strike 1",
+          "participation": "off_map_reserve",
+          "earliest_release_local": "2026-06-15T13:30:00+03:00"
+        }
+      ]
+    }
+  },
+  "scenario_history": []
+}

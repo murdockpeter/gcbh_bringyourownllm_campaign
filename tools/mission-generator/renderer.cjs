@@ -28,7 +28,9 @@ function renderUnit(unit, alliance) {
   lines.push(`    UI.SetFuelFraction(${f(unit.fuelFraction)})`);
   if (['air_defense', 'coastal_strike', 'reconnaissance', 'maritime_patrol', 'fighter', 'strike'].includes(unit.role)) lines.push('    UI.SetAllSensorState(1)');
   for (const magazine of unit.magazines) lines.push(`    SM.AddToUnitMagazine(unit.unitName, ${q(magazine.item)}, ${magazine.quantity})`);
-  unit.tasks.forEach((task, index) => lines.push(`    UI.AddTask(${q(task)}, ${f(index + 1)}, ${task === 'AutoAttack' ? 0 : 3})`));
+  // AirAttack and SubmarineAttack acquire course/speed control at priority 2.
+  // Navigation must yield to them, regardless of its position in the task list.
+  unit.tasks.forEach((task, index) => lines.push(`    UI.AddTask(${q(task)}, ${f(task === 'Nav' ? 1 : index + 1)}, ${task === 'AutoAttack' ? 0 : 3})`));
   for (const point of unit.route) {
     lines.push(`    UI.add_waypoint_advanced(${f(point.lat)}, ${f(point.lon)}, ${f(point.altitude || 0)}, ${f(point.speed || unit.speed)})`);
   }

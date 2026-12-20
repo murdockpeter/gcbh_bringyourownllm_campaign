@@ -13,7 +13,7 @@ const { ARCHETYPES, getArchetype } = require('../../tools/mission-generator/arch
 const { boundedQuantity, buildObjectives, assertApprovedGoals } = require('../../tools/mission-generator/objectives.cjs');
 const { jitterPoint, pointFromBox, placeUnits } = require('../../tools/mission-generator/placement.cjs');
 const { scoreUnit, assessBalance } = require('../../tools/mission-generator/balance.cjs');
-const { renderScenario } = require('../../tools/mission-generator/renderer.cjs');
+const { renderScenario, renderUnit } = require('../../tools/mission-generator/renderer.cjs');
 const { shiftLocalDateTime, applyVariation } = require('../../tools/mission-generator/variation.cjs');
 const { validateContinuity } = require('../../tools/mission-generator/continuity.cjs');
 const { summarizeLaunchers, loadoutMenus } = require('../../tools/mission-generator/loadout-picker.cjs');
@@ -277,6 +277,25 @@ test('renderer emits current coordinates, persistence controls, and approved goa
   assert.match(source, /# Scenario version: 0\.2\.1/);
   assert.match(source, /SetFuelFraction\(0\.750000\)/);
   assert.doesNotMatch(source, /TimeGoal/);
+});
+
+test('navigation yields course and speed control to priority-2 attack tasks regardless of task order', () => {
+  const taskLists = [
+    ['Aircraft1', 'AutoAttack', 'Nav'],
+    ['Aircraft1', 'Nav'], // Player enables AutoAttack after scenario startup.
+    ['Ship1', 'ShipDefense', 'AutoAttack', 'Nav'],
+    ['Submarine1', 'AutoAttack', 'Nav'],
+    ['Nav', 'Aircraft1', 'AutoAttack'],
+    ['Aircraft1', 'AirEvade', 'AutoAttack', 'Nav'],
+  ];
+  for (const tasks of taskLists) {
+    const source = renderUnit(plannedUnit({ tasks }), 1);
+    const nav = /UI\.AddTask\("Nav", ([\d.]+), (\d+)\)/.exec(source);
+    assert.ok(nav, tasks.join(', '));
+    assert.ok(Number(nav[1]) < 2, 'Nav must yield to the game attack tasks at priority 2');
+    assert.equal(Number(nav[2]), 3, 'Navigation retains its existing persistence attributes');
+    assert.equal(source.includes('UI.AddTask("AutoAttack"'), tasks.includes('AutoAttack'));
+  }
 });
 
 test('renderer emits staged aircraft after their active host', () => {

@@ -5,7 +5,7 @@ Mission Generator v2 creates a playable GCB Horizon Python scenario from persist
 ## Requirements
 
 - Node.js 24 or newer
-- A local GCB Horizon database (schema versions 2 through 4)
+- A local GCB Horizon database (schema versions 2 through 5)
 - A theater definition in `theaters/`
 - The real-world coastline dataset used by `mission-map`
 
@@ -115,6 +115,8 @@ Selection precedence is: named-unit `loadout_overrides`, platform-class `loadout
 For aircraft emitted as `staged` or `maintenance`, the generator also builds an aviation-store catalog on their declared carrier or airbase. It includes every date-valid database loadout plus every scenario preset known for that aircraft class. The host receives, for each store type, enough inventory to give every hosted aircraft one complete copy of whichever catalog loadout uses the most of that store; host `ammo_pct` scales the final quantity. The selected loadout is still applied to the aircraft at scenario start, while the alternate stores allow the player to change a reserve aircraft's loadout in the flight-deck interface. The manifest records the catalog and resulting host inventory.
 
 “All database loadouts” is literal. If the game database defines special or nuclear configurations as date-valid for an aircraft, their stores are included. Campaign authors who do not want those options should use a platform with an appropriately constrained database catalog until an exclusion policy is added.
+
+Navigation is emitted at priority `1`, below the game's priority-`2` attack tasks, so following a route yields course and speed control to an attack. This applies to every generated unit, including aircraft on which the player enables AutoAttack after startup. Task-list order does not raise navigation priority.
 
 ## Quality gates
 

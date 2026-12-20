@@ -24,8 +24,8 @@ class GameDatabase {
     } catch (error) {
       throw new GeneratorError('DATABASE_OPEN', `Could not open GCB Horizon database: ${databasePath}`, error.message);
     }
-    if (!Number.isInteger(this.schemaVersion) || this.schemaVersion < 2 || this.schemaVersion > 4) {
-      throw new GeneratorError('DATABASE_VERSION', `Supported database schema versions are 2 through 4; found ${this.schemaVersion}`);
+    if (!Number.isInteger(this.schemaVersion) || this.schemaVersion < 2 || this.schemaVersion > 5) {
+      throw new GeneratorError('DATABASE_VERSION', `Supported database schema versions are 2 through 5; found ${this.schemaVersion}`);
     }
     const requiredTables = ['platform_setup', 'platform_launcher', 'launcher_loadout', 'launcher_configuration'];
     const availableTables = new Set(this.db.prepare("SELECT name FROM sqlite_master WHERE type = 'table'").all().map((row) => row.name));
